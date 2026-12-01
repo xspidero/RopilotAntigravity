@@ -1,0 +1,14 @@
+{
+  "name": "ropilot-antigravity",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Add Google Antigravity (agy) as a native AI provider in Ropilot Studio alongside ChatGPT Codex, Claude, and Ropilot Credits.",
+  "license": "MIT",
+  "dependencies": {
+    "@electron/asar": "3.2.15"
+  },
+  "scripts": {
+    "test": "node tests/run_tests.mjs"
+  }
+}
